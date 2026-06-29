@@ -1,0 +1,20 @@
+{
+  "name": "chrome-cookies-mcp",
+  "version": "0.1.0",
+  "description": "MCP server that reads cookies for a given domain from a running Chrome via the DevTools Protocol (CDP).",
+  "type": "module",
+  "bin": {
+    "chrome-cookies-mcp": "src/index.mjs"
+  },
+  "scripts": {
+    "start": "node src/index.mjs",
+    "launch-chrome": "node src/launch-chrome.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4"
+  },
+  "license": "MIT"
+}

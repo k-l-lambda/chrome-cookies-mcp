@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Local environment configuration (machine-specific: paths, ports, profile).
+# Never commit. Use .env.example as the template.
+.env.local
+.env
+*.local
+
+# Logs / temp
+*.log
+logs/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
